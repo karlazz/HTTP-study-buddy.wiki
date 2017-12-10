@@ -4,12 +4,13 @@ Follow-up questions:
 * how does DNS work?
 
 Our links:  
+* The anatomy of a packet: [https://www.techrepublic.com/article/exploring-the-anatomy-of-a-data-packet/](https://www.techrepublic.com/article/exploring-the-anatomy-of-a-data-packet/)
+
+* Tutsplus -- HTTP Protocol Every Web Developer Should Know: [https://code.tutsplus.com/tutorials/http-the-protocol-every-web-developer-must-know-part-1--net-31177](https://code.tutsplus.com/tutorials/http-the-protocol-every-web-developer-must-know-part-1--net-31177)
+
 * Karla's slides/notes: structure, sample requests, sample responses, network flow diagrams.  [https://drive.google.com/open?id=1hucX0kv3tzV70UrpXuRgbVOt8GbV-QHk1kTBM-UYDmE](https://drive.google.com/open?id=1hucX0kv3tzV70UrpXuRgbVOt8GbV-QHk1kTBM-UYDmE)
 
 * reliable transport protocols like TCP/IP - [reliable transport protocals like TCP/IP - https://www.researchgate.net/post/Alternatives_to_TCP_IP](reliable transport protocals like TCP/IP - https://www.researchgate.net/post/Alternatives_to_TCP_IP)
 
 * What is the usefulness of put and delete? [https://stackoverflow.com/questions/12142652/what-is-the-usefulness-of-put-and-delete-http-request-methods](https://stackoverflow.com/questions/12142652/what-is-the-usefulness-of-put-and-delete-http-request-methods)
 
-* The anatomy of a packet: [https://www.techrepublic.com/article/exploring-the-anatomy-of-a-data-packet/](https://www.techrepublic.com/article/exploring-the-anatomy-of-a-data-packet/)
-
-* Tutsplus -- HTTP Protocol Every Web Developer Should Know: [https://code.tutsplus.com/tutorials/http-the-protocol-every-web-developer-must-know-part-1--net-31177](https://code.tutsplus.com/tutorials/http-the-protocol-every-web-developer-must-know-part-1--net-31177)
