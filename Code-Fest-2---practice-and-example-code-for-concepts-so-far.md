@@ -1,0 +1,1 @@
+Examples of Authentication and redirection and whatever in Javascript, PHP, jQuery, express, curl, WordPress, python, etc.
