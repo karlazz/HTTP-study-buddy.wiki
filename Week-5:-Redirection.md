@@ -1,1 +1,1 @@
-"Magic is the only honest profession. A magician promises to deceive you and he does." – Karl Germain
+"What the eyes see and the ears hear, the mind believes." – Harry Houdini
