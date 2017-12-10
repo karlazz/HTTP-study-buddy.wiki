@@ -1,0 +1,1 @@
+Examples of Get Post and whatever in Javascript, PHP, jQuery, express, curl, WordPress, python, etc.
