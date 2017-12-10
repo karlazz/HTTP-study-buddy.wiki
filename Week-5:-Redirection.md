@@ -1,0 +1,1 @@
+"Magic is the only honest profession. A magician promises to deceive you and he does." – Karl Germain
