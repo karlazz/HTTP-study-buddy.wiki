@@ -20,16 +20,22 @@ Interesting and short: [https://tonydelanuez.com/PHP-Consuming-REST-APIs-with-CU
 **WordPress HTTP Requests API:**
 
 Good: https://codex.wordpress.org/HTTP_API
+
 Better: https://www.sitepoint.com/the-wordpress-http-api/
+
 Interesting extra: https://www.sitepoint.com/handling-post-requests-the-wordpress-way/ : a discussion of admin_post.php and an example of an alternative way to handle forms
  
 
 
 **Jquery then Javascript discussion of handling requests**
 http://api.jquery.com/jquery.ajax/
+
 http://youmightnotneedjquery.com/
+
 https://www.w3schools.com/jquery/ajax_get.asp
 
+
 https://developer.mozilla.org/en-US/docs/Web/Guide/AJAX/Getting_Started
+
 https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Using_XMLHttpRequest
 contains examples
