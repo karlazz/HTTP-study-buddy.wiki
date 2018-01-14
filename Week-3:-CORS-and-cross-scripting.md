@@ -6,7 +6,7 @@ Links:
 
 [https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies)
 
-[https://www.html5rocks.com/en/tutorials/cors/](https://www.html5rocks.com/en/tutorials/cors/)https://www.html5rocks.com/en/tutorials/cors/
+This article for CORS but the site is good for other info: [https://www.html5rocks.com/en/tutorials/cors/](https://www.html5rocks.com/en/tutorials/cors/)https://www.html5rocks.com/en/tutorials/cors/
 
 Adam likes this for Javascript guidance: [http://2ality.com/index.html](http://2ality.com/index.html)
 [https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
