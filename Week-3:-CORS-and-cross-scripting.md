@@ -2,6 +2,11 @@ The Cross-Origin Resource Sharing standard works by adding new HTTP headers that
 
 Links: 
 
+[https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS)
+
+[https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies)
+
 [https://www.html5rocks.com/en/tutorials/cors/](https://www.html5rocks.com/en/tutorials/cors/)https://www.html5rocks.com/en/tutorials/cors/
 
+Adam likes this for Javascript guidance: [http://2ality.com/index.html](http://2ality.com/index.html)
 [https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
