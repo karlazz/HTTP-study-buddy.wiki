@@ -28,14 +28,15 @@ Interesting extra: https://www.sitepoint.com/handling-post-requests-the-wordpres
 
 
 **Jquery then Javascript discussion of handling requests**
-http://api.jquery.com/jquery.ajax/
 
-http://youmightnotneedjquery.com/
+http://api.jquery.com/jquery.ajax/
 
 https://www.w3schools.com/jquery/ajax_get.asp
 
 
 https://developer.mozilla.org/en-US/docs/Web/Guide/AJAX/Getting_Started
 
-https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Using_XMLHttpRequest
+food for thought: http://youmightnotneedjquery.com/
+
+**Javascript:** https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Using_XMLHttpRequest
 contains examples
