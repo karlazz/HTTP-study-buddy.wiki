@@ -17,7 +17,7 @@ This cross-origin sharing standard is used to enable cross-site HTTP requests fo
 * Scripts (for unmuted exceptions).
 
 
-###Links: 
+### Links: 
 
 [https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS)
 
