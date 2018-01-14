@@ -1,21 +1,24 @@
-https://www.sitepoint.com/the-wordpress-http-api/
-https://codex.wordpress.org/HTTP_API
-https://www.sitepoint.com/handling-post-requests-the-wordpress-way/ : a discussion of admin_post.php and an example of an alternative way to handle forms
- 
-
-
+### Basics from a server side point of view:
 http://www.restapitutorial.com/lessons/httpmethods.html
 
 
-PHP documentation for: 
+**PHP Server side helpers:**
+
 $_SERVER (http://php.net/manual/en/reserved.variables.server.php) 
 breaks out the components of the incoming http request
 
 $_REQUEST (http://php.net/manual/en/reserved.variables.request.php) 
 
 
+**WordPress HTTP Requests API:**
+
+Good: https://codex.wordpress.org/HTTP_API
+Better: https://www.sitepoint.com/the-wordpress-http-api/
+Interesting extra: https://www.sitepoint.com/handling-post-requests-the-wordpress-way/ : a discussion of admin_post.php and an example of an alternative way to handle forms
+ 
 
 
+**Jquery then Javascript discussion of handling requests**
 http://api.jquery.com/jquery.ajax/
 http://youmightnotneedjquery.com/
 https://www.w3schools.com/jquery/ajax_get.asp
