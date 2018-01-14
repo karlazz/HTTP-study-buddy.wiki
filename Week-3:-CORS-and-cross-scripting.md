@@ -18,3 +18,5 @@ This article for CORS but the site is good for other info: [https://www.html5roc
 
 Adam likes this for Javascript guidance: [http://2ality.com/index.html](http://2ality.com/index.html)
 [https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
+
+This is an interesting situation showing both javascript and PHP, with links to other examples: [https://stackoverflow.com/questions/40344261/implementing-a-javascript-cors-example](https://stackoverflow.com/questions/40344261/implementing-a-javascript-cors-example)
