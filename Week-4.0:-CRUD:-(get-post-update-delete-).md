@@ -9,6 +9,13 @@ breaks out the components of the incoming http request
 
 $_REQUEST (http://php.net/manual/en/reserved.variables.request.php) 
 
+**PHP Client Requests**
+Use Curl library or file_get_contents()
+
+[http://php.net/manual/en/book.curl.php](http://php.net/manual/en/book.curl.php)
+
+Interesting and short: [https://tonydelanuez.com/PHP-Consuming-REST-APIs-with-CURL-or-file_get_contents/](https://tonydelanuez.com/PHP-Consuming-REST-APIs-with-CURL-or-file_get_contents/)
+
 
 **WordPress HTTP Requests API:**
 
