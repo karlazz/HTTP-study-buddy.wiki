@@ -6,6 +6,9 @@ Most of the work is done on the server side, where the server has to be set up t
 
 [https://enable-cors.org/server_expressjs.html](https://enable-cors.org/server_expressjs.html)
 
+The browser may have to make a “preflight” option request in order to gain permission to then send the resource request.  There are other restrictions, and some browsers are pickier than others (Safari).
+
+
 ### Use cases for CORS (from Mozilla)
 This cross-origin sharing standard is used to enable cross-site HTTP requests for:
 
