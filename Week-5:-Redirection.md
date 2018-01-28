@@ -4,3 +4,7 @@ All about 301 and 302:
 
 https://developer.mozilla.org/en-US/docs/Web/HTTP/Redirections 
 
+Following redirects with curl options: https://davidwalsh.name/curl-follow-redirects
+
+
+
