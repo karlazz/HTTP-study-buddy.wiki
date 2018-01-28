@@ -1,1 +1,6 @@
 "What the eyes see and the ears hear, the mind believes." – Harry Houdini
+
+All about 301 and 302:
+
+https://developer.mozilla.org/en-US/docs/Web/HTTP/Redirections 
+
