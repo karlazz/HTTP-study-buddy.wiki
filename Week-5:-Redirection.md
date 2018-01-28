@@ -6,5 +6,9 @@ https://developer.mozilla.org/en-US/docs/Web/HTTP/Redirections
 
 Following redirects with curl options: https://davidwalsh.name/curl-follow-redirects
 
+Meta tag redirection: see "refresh" : https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta
+
+
+
 
 
